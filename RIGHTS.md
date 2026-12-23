@@ -18,11 +18,11 @@ The fixed-seed generator creates invented records representing no actual custome
 
 ## Zenodo archiving rights statement
 
-On 17 October 2026, the project author approved manual archiving in the existing Zenodo account under the following custom rights statement:
+The project author approved the following custom rights statement for the Zenodo archive on 17 October 2026.
 
 **No general software reuse licence — rights reserved**
 
 This software is publicly available for viewing and scholarly citation. No general permission to modify, redistribute or commercially use the original software is granted. Uses requiring authorisation must be agreed with the relevant rights holder. Applicable statutory rights and platform terms remain unaffected. Olist data and other third-party materials retain their respective terms.
 
-This approval does not grant an open-source licence or additional reuse permissions. Automatic GitHub archiving must remain disabled unless its rights metadata are separately verified. Version 0.1.0 was manually archived on 17 October 2026 under this statement: [Zenodo record](https://zenodo.org/records/23435889), DOI [10.5281/zenodo.23435889](https://doi.org/10.5281/zenodo.23435889). DOI registration does not grant additional reuse rights. See [archive provenance](docs/ARCHIVE.md).
+[Zenodo version 0.1.0](https://doi.org/10.5281/zenodo.23435889) was archived under this statement on 17 October 2026. Neither publication nor DOI registration grants an open-source licence or additional reuse rights. Automatic GitHub archiving must remain disabled unless its rights metadata are separately verified. See [archive provenance](docs/ARCHIVE.md).
 

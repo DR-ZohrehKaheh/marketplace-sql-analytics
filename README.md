@@ -1,19 +1,13 @@
 # Marketplace SQL Analytics
 
-[![Validate SQL portfolio](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/workflows/ci.yml)
+[![SQL and Python checks](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23435889.svg)](https://doi.org/10.5281/zenodo.23435889)
 
-**Customer & Category Intelligence · SQL · SQLite · Python**
+Which product categories account for the most delivered item value? How concentrated are sales among sellers? How often do customers place another order?
 
-A reproducible analytics case study for turning marketplace orders, items, customers, products and sellers into clearly defined business metrics. It demonstrates SQL joins and window functions, customer identity resolution, data-quality controls and independent verification of analytical outputs.
+This project uses SQLite to answer those questions from historical Olist orders. Python imports the source tables, exports the query results and independently recalculates the metrics. A synthetic dataset lets you run all nine queries without downloading customer data.
 
-**Author and maintainer:** [Dr Zohreh Kaheh](https://github.com/DR-ZohrehKaheh) · [Personal website](https://dr-zohrehkaheh.github.io/)
-
-## Business problem and objectives
-
-Which categories account for observed purchases? How concentrated are purchases among sellers? How often do identified customers order again? This project builds a descriptive evidence layer for investigating those questions, with explicit definitions of item value, distinct orders and customer identity.
-
-An independent portfolio case study using historical public Olist data, with a focus on descriptive analysis and reproducible methods.
+[Dr Zohreh Kaheh](https://github.com/DR-ZohrehKaheh) · [Project website](https://dr-zohrehkaheh.github.io/software.html) · [Quick start](#quick-start) · [Metric definitions](docs/METRIC_DEFINITIONS.md) · [Validation](docs/VALIDATION.md)
 
 ## Verified scope
 
@@ -48,7 +42,7 @@ The first pipeline run creates `data/marketplace.sqlite` and `reports/synthetic/
 python src/pipeline.py --mode synthetic --db data/demo-2.sqlite --output-dir reports/demo-2
 ```
 
-Use `--overwrite` only when intentionally replacing an existing database; a failed build preserves its previous contents. Reports always require a new output directory. `--quiet` suppresses printed result samples.
+Use `--overwrite` only to replace an existing database deliberately. The importer validates a temporary database before moving it into place. A new database uses a same-directory rename on Windows and a hard link on POSIX systems. Reports always require a new output directory. `--quiet` suppresses printed result samples.
 
 ## Repository structure
 
@@ -115,9 +109,11 @@ The [synthetic demonstration](docs/SYNTHETIC_DEMO.md) contains invented, reprodu
 
 ## Scope of the published version
 
-This published version covers descriptive analytics of observed purchases. Exposure and conversion measurement, unmet-demand estimation, inventory analysis, causal inference, customer lifetime value and production deployment are outside this release's scope. The source records support observed purchase metrics; exposure, inventory and complete customer follow-up would require additional data. Repeat share describes observed repeat purchasing rather than cohort retention. Missing timestamps and itemless orders mean different analyses can have different populations. Money is stored as SQLite `REAL` and displayed to two decimals for analytical reporting; accounting-ledger functionality is outside the published scope.
-
-Useful extensions include parameterised analysis dates with explicit observation-window checks, cohort retention, separately aggregated payments/refunds, and query-performance evaluation on larger data. Each extension needs its own metric definitions and tests.
+- An order can contain items from several categories. Adding category order counts can double-count orders.
+- Repeat share is the percentage of customers with at least two delivered orders among customers with at least one delivered order. A retention rate would require a defined cohort and comparable follow-up.
+- Missing timestamps and orders without items affect which rows enter each analysis. See the [metric definitions](docs/METRIC_DEFINITIONS.md).
+- Recorded purchases cannot reveal product exposure, unmet demand or conversion rates. The tables describe the historical sample.
+- SQLite stores monetary amounts as `REAL`. Reports round values to two decimals for descriptive analysis.
 
 ## Citation and rights
 
@@ -130,7 +126,7 @@ Please cite the archived software when referring to this project:
 - Concept DOI: [10.5281/zenodo.23435888](https://doi.org/10.5281/zenodo.23435888) — represents all versions and resolves to the latest one.
 - Citation files: [CITATION.cff](CITATION.cff) and [CITATION.bib](CITATION.bib). GitHub's **Cite this repository** control also provides formatted citations.
 
-The archive contains the 30 tracked files at commit [`d7cafad54af52b07d158a7df330433885ae51445`](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/commit/d7cafad54af52b07d158a7df330433885ae51445). Citation and publication-status edits made after DOI registration are later repository changes, not part of that snapshot. The release tag has not been moved. Include a commit identifier when citing a later revision; see [archive provenance](docs/ARCHIVE.md).
+The archive contains the 30 files tracked at commit [`d7cafad54af52b07d158a7df330433885ae51445`](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/commit/d7cafad54af52b07d158a7df330433885ae51445). When citing later changes, include the commit identifier alongside the DOI. See the [archive record](docs/ARCHIVE.md).
 
 **No general software reuse licence — rights reserved.** Public viewing and scholarly citation do not grant general permission to modify, redistribute or commercially use the original software. See [RIGHTS.md](RIGHTS.md); Olist data retain their separate terms.
 

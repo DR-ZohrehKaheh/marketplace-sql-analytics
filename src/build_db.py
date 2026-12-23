@@ -188,8 +188,12 @@ def _write(db_path: Path, customers: list, sellers: list, products: list, orders
                                  [(k, json.dumps(v)) for k,v in metadata.items()])
         if overwrite:
             os.replace(temporary, db_path)
+        elif os.name == 'nt':
+            # On Windows rename fails if the destination exists, even after the initial check.
+            os.rename(temporary, db_path)
         else:
-            os.link(temporary, db_path)  # Atomic no-clobber publication of a complete database.
+            # POSIX rename can overwrite the destination. Create a new link instead.
+            os.link(temporary, db_path)
         print(f'Created {db_path}: {len(orders)} orders, {len(items)} item rows')
     finally:
         Path(temporary).unlink(missing_ok=True)

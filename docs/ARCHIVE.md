@@ -20,12 +20,12 @@ Original datasets, historical databases, customer-level reports, private evaluat
 
 [GitHub Actions run 39027040535](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/runs/39027040535) passed 36 tests, generated the synthetic reports and independently reconciled all nine analyses on Ubuntu and Windows. Historical Olist execution was not repeated during archiving.
 
-The manual deposit uses **No general software reuse licence — rights reserved**, as approved in [RIGHTS.md](../RIGHTS.md). No default Creative Commons or open-source software licence was applied. Automatic GitHub archiving remains disabled.
+The archived software uses the rights statement **No general software reuse licence — rights reserved**. See [RIGHTS.md](../RIGHTS.md) for the applicable terms.
 
 Both DOI links resolved to this published project and version when checked on 17 October 2026. The version DOI identifies this snapshot; the concept DOI represents all versions and can resolve to a later release in future.
 
 ## Later repository metadata
 
-The archived files include the pre-DOI `CITATION.cff` and preparation-status wording. DOI citations, this provenance record and updated publication-status documentation were added to the repository after the archive was published. They are not present inside the archived ZIP. The existing release tag has not been moved.
+The ZIP contains the original citation file as it appeared before DOI registration. The default branch includes the DOI and subsequent documentation changes.
 
 For this release, use [CITATION.cff](../CITATION.cff) or [CITATION.bib](../CITATION.bib) from the current repository. Cite an additional commit identifier when referring to later changes.

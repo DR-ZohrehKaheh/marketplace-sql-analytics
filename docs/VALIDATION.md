@@ -60,7 +60,7 @@ CI uses synthetic data only; historical Olist validation was executed separately
 
 ## Scope of the published version
 
-This published portfolio version focuses on descriptive SQL analytics, data-quality controls and independent verification of analytical outputs. Event-time delivery-status reconstruction, complete outcome follow-up, causal inference, predictive-model validation and production deployment are outside the scope of this release.
+The checks cover the descriptive SQL analyses, input quality and independent reconciliation of the results. Event-time delivery-status reconstruction, complete outcome follow-up, causal inference, predictive-model validation and production deployment are outside the scope of this release.
 
 The analyses use a historical snapshot with retrospective delivery status and no guarantee of complete follow-up. Feature and RFM cutoffs are fixed historical examples; repeat share measures observed repeat purchasing rather than cohort retention, and NTILE bands can split ties. Monetary values use SQLite REAL for analytical summaries; financial-ledger functionality is outside this release's scope.
 

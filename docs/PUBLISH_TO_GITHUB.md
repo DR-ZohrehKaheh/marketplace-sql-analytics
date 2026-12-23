@@ -1,16 +1,15 @@
-# Publication and maintenance checks
+# Reproducing the marketplace checks
 
-Target repository: `DR-ZohrehKaheh/marketplace-sql-analytics`.
+Use Python 3.12 and a fresh checkout. Run these commands from the repository root.
 
-1. Run the tests, synthetic pipeline and independent reconciliation in the README from a clean Python 3.12 environment.
-2. If using separately sourced Olist data, run the same reconciliation on that database and keep generated reports local.
-3. Review the exact file list. Exclude raw CSVs, database files, reports, environments, logs, archives and credentials. Ignore rules are a safeguard, not a substitute for review.
-4. Inspect any existing repository before changing it; preserve unrelated work. Publish source files with their directory structure on `main`.
-5. Confirm the uploaded files match the reviewed version, inspect the rendered README and verify the GitHub Actions results on Ubuntu and Windows.
-6. Once the repository is live, set `repository-code` in `CITATION.cff` to its actual URL and verify GitHub's citation feature. Do not claim a release date or DOI before one exists.
+```bash
+python -m unittest discover -s tests -v
+python src/pipeline.py --mode synthetic
+python src/validate_results.py --db data/marketplace.sqlite
+```
 
-Suggested description: `SQL and Python marketplace analytics: customer identity, category value, seller concentration, historical RFM and independently verified data-quality checks.`
+The test suite covers ingestion, edge cases and command-line behaviour. The pipeline builds the SQLite database and writes reports to `reports/synthetic/`. The final command recalculates all nine analyses from the source tables using Python and decimal arithmetic.
 
-Suggested topics: `sql`, `sqlite`, `python`, `customer-analytics`, `rfm-analysis`, `data-quality`, `marketplace-analytics`.
+The [GitHub Actions workflow](../.github/workflows/ci.yml) runs the synthetic checks on Ubuntu and Windows. The [validation record](VALIDATION.md) reports the separate historical Olist run. The data guide explains [how to obtain the source files](../data/README.md).
 
-A software licence or Zenodo deposit requires a separate rights decision. The Olist data licence does not automatically license the source code.
+Keep original CSVs, local databases, customer-level outputs and credentials out of version control. The [archive record](ARCHIVE.md) identifies the released files and checksums. The [rights statement](../RIGHTS.md) distinguishes the code from the separately licensed data.
