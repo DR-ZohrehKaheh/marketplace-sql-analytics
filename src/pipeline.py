@@ -19,6 +19,7 @@ def main():
     p.add_argument('--quiet', action='store_true', help='Do not print query result samples')
     args = p.parse_args()
     destination = args.output_dir or BASE/'reports'/args.mode
+    # Check the report path before replacing an existing database, even with --overwrite.
     if destination.exists() or destination.is_symlink():
         p.error('Reports already exist; select a new --output-dir before rebuilding the database')
     if args.mode == 'olist':

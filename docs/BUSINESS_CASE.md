@@ -21,6 +21,8 @@ A marketplace analytics team needs interpretable metrics before deciding which c
 - **Item value excludes** freight, refunds, discounts, payments, taxes, commissions and costs. Never call this profit; avoid inferring platform net revenue.
 - **RFM and historic customer features are retrospective.** Final `delivered` status may be known only after the analysis cutoff. Do not treat retrospective labels as contemporaneous model features.
 
+See [metric definitions](METRIC_DEFINITIONS.md) for the calculation rules and [the synthetic example](SYNTHETIC_DEMO.md) for sample results.
+
 ## Illustrative next business action
 
 If a state/category has high item value and concentrated observed purchases among few sellers, flag it for *further investigation* by an operations analyst. Real decisions require current seller availability and inventory, unit economics, and customer exposure data absent from Olist.

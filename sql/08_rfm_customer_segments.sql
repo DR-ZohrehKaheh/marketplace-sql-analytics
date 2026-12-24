@@ -1,6 +1,7 @@
 -- Q8: reproducible RFM-style descriptive bands as of 2018-09-01.
 -- Final delivered status is known retrospectively, not necessarily at purchase time.
 -- These are rankings for analysis, NOT deployed customer scores or churn labels.
+-- Customer IDs break ties, so equal metric values can fall into different quartiles.
 WITH order_item_value AS (
     SELECT order_id, SUM(price) AS item_value FROM order_items GROUP BY order_id
 ), customer_history AS (

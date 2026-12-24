@@ -2,6 +2,7 @@
 -- WARNING: delivered status in Olist is a final retrospective attribute, not
 -- provably known as of cutoff. This is NOT a point-in-time production feature set.
 -- For valid operational features, event-time delivery status history is needed.
+-- The repeat window covers 1 through 30 July 2018, inclusive.
 WITH order_values AS (
     SELECT order_id, SUM(price) AS item_value
     FROM order_items GROUP BY order_id

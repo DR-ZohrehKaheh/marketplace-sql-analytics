@@ -1,4 +1,5 @@
 -- Q9: explicit dataset-quality profile. Missing product records are retained in Q1/Q6.
+-- An item without a matching product also contributes to the missing-category count.
 SELECT 'orders_total' AS check_name, COUNT(*) AS observed_count FROM orders
 UNION ALL
 SELECT 'orders_delivered', COUNT(*) FROM orders WHERE order_status='delivered'

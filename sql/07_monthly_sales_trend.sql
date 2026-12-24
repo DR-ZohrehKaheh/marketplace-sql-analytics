@@ -1,5 +1,6 @@
 -- Q7: monthly historical purchasing activity, grouped on purchase month.
 -- Item value excludes freight; item count and order count have different grains.
+-- Each delivered order contributes one to delivered_orders and its item count to sold_item_rows.
 SELECT SUBSTR(o.purchase_ts, 1, 7) AS purchase_month,
        COUNT(DISTINCT o.order_id) AS delivered_orders,
        COUNT(DISTINCT c.customer_unique_id) AS observed_customers,

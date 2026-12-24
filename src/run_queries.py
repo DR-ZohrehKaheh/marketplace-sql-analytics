@@ -54,6 +54,7 @@ def run_queries(db: Path, names: list[str], export_csv: bool = False,
                       if has_provenance else {'mode': 'unverified_external'})
     if export_csv:
         destination.parent.mkdir(parents=True, exist_ok=True)
+        # Stage the CSVs and metadata together before publishing the directory in one rename.
         temporary = Path(tempfile.mkdtemp(prefix='.reports-', dir=destination.parent))
         try:
             for name, records in result.items():

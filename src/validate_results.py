@@ -28,6 +28,7 @@ def percent(numerator, denominator):
 
 def tiles(rows, key):
     ordered = sorted(rows, key=key)
+    # SQLite NTILE(4) assigns any extra rows to the earliest buckets first.
     size, remainder = divmod(len(ordered), 4)
     scores, start = {}, 0
     for bucket in range(1, 5):

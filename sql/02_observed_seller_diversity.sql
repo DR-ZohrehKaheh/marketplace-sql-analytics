@@ -1,4 +1,5 @@
 -- Seller diversity among observed DELIVERED orders, not available marketplace selection.
+-- Count a seller once per state and category even when several delivered items came from that seller.
 WITH completed_items AS (
     SELECT c.customer_state,
            COALESCE(NULLIF(TRIM(p.product_category_name), ''), 'unknown') AS product_category,

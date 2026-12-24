@@ -1,6 +1,7 @@
 -- Q6: category mix within each state using a window function.
 -- A category's order count is not additive across categories: an order can contain several.
 -- Monetary shares use unrounded SUM(price) to avoid intermediate rounding.
+-- Rank ties at cent precision are resolved by category name within each state.
 WITH category_value AS (
     SELECT c.customer_state,
            COALESCE(NULLIF(TRIM(p.product_category_name), ''), 'unknown') AS product_category,

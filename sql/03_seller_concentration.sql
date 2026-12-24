@@ -1,4 +1,5 @@
 -- Ranked sellers by state and category using completed purchases.
+-- Compute each share against all sellers in the group before selecting the top three.
 WITH seller_value AS (
     SELECT c.customer_state,
            COALESCE(NULLIF(TRIM(p.product_category_name), ''), 'unknown') AS product_category,

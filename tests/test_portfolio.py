@@ -49,6 +49,7 @@ class TestPortfolioMetrics(unittest.TestCase):
             self.assertGreater(len(shares), 0)
             for state, percentages in shares.items():
                 with self.subTest(state=state):
+                    # Rounding each category share to two decimals can shift the sum slightly.
                     self.assertAlmostEqual(sum(percentages), 100, delta=0.06)
 
     def test_monthly_sales_reconciles(self):

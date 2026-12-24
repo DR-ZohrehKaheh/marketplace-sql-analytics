@@ -20,6 +20,7 @@ class TestEdgeCases(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory()
         self.folder=Path(self.tmp.name)
         self.db=self.folder/'case.sqlite'
+        # C1 and C2 are different customer IDs for the same buyer, U1.
         self.customers=[('C1','U1',None,'SP'),('C2','U1',None,'SP'),('C3','U2',None,'SP')]
         self.sellers=[('S1',None,'SP'),('S2',None,'SP')]
         self.products=[('P1','books'),('P2','  ')]

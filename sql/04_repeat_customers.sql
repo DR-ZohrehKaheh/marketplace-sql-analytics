@@ -1,5 +1,6 @@
 -- Repeat customer share among identifiable observed DELIVERED orders.
 -- Multiple customer_id values may map to one customer_unique_id in Olist.
+-- With no eligible customers, the repeat count is zero and the percentage is NULL.
 WITH purchases AS (
     SELECT c.customer_unique_id, o.order_id, date(o.purchase_ts) AS order_date,
            ROW_NUMBER() OVER (
