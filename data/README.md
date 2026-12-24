@@ -2,6 +2,10 @@
 
 The repository distributes no original Olist data. The synthetic generator creates fictitious records with Python's `random.Random(47)`; these are illustrative records, not observed marketplace transactions.
 
+Run `python src/pipeline.py --mode synthetic` from the repository root to try the workflow without downloading any data.
+
+## Historical data
+
 Obtain the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) from its official Kaggle page. Extract these five files locally into `data/olist/`:
 
 - `olist_customers_dataset.csv`

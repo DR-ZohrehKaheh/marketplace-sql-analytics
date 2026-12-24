@@ -13,6 +13,7 @@ from build_db import build_synthetic_database
 class TestMarketplaceSQL(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        # Each test opens its own connection to the same temporary synthetic database.
         cls.tmp = tempfile.TemporaryDirectory()
         cls.db = Path(cls.tmp.name) / 'test.sqlite'
         build_synthetic_database(cls.db)

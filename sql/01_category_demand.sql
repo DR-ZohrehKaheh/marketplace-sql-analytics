@@ -2,6 +2,7 @@
 -- Grain = one row per (customer_state, product_category).
 -- Count DISTINCT order_id because a delivered order can have several items.
 -- Do not join order-level payments here: that would multiply order totals.
+-- An order spanning two categories counts once in each, so category counts are not additive.
 WITH category_totals AS (
     SELECT c.customer_state,
            COALESCE(NULLIF(TRIM(p.product_category_name), ''), 'unknown') AS product_category,

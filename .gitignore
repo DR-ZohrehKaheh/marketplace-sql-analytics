@@ -8,9 +8,12 @@
 *.csv
 *.zip
 *.log
+
+# Private keys and certificates
 *.pem
 *.key
-# local tooling
+
+# Local tooling and environment files
 .venv/
 venv/
 __pycache__/
