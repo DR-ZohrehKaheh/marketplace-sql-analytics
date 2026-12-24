@@ -4,7 +4,7 @@
 - Author: **Zohreh Kaheh** ([ORCID](https://orcid.org/0000-0002-8518-8545))
 - Version: **0.1.0**; tag: **v0.1.0**
 - GitHub publication: **2026-10-17T11:43:50Z**
-- Release: https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/releases/tag/v0.1.0
+- [Release notes for v0.1.0](RELEASE_NOTES_v0.1.0.md)
 - Archived commit: `d7cafad54af52b07d158a7df330433885ae51445`
 - Git tree: `87f1b3f37b1032848ab454a9fa038480ed684b21`
 - Zenodo record: https://zenodo.org/records/23435889
@@ -18,7 +18,7 @@ The manually prepared ZIP contains the exact tracked file contents at the releas
 
 Original datasets, historical databases, customer-level reports, private evaluation outputs, manuscripts, student reports, trained models and local environment files are excluded. A scan of the tracked source for common embedded credential patterns found none; it is not a comprehensive security audit.
 
-[GitHub Actions run 39027040535](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/runs/39027040535) passed 36 tests, generated the synthetic reports and independently reconciled all nine analyses on Ubuntu and Windows. Historical Olist execution was not repeated during archiving.
+The [verification record](VALIDATION.md#ci-and-publication-status) shows that GitHub Actions run `39027040535` passed 36 tests, generated the synthetic reports and independently reconciled all nine analyses on Ubuntu and Windows. Historical Olist execution was not repeated during archiving.
 
 The archived software uses the rights statement **No general software reuse licence — rights reserved**. See [RIGHTS.md](../RIGHTS.md) for the applicable terms.
 

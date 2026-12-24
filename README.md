@@ -1,6 +1,6 @@
 # Marketplace SQL Analytics
 
-[![SQL and Python checks](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/workflows/ci.yml)
+[![SQL and Python checks](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23435889.svg)](https://doi.org/10.5281/zenodo.23435889)
 
 Which product categories account for the most delivered item value? How concentrated are sales among sellers? How often do customers place another order?
@@ -16,7 +16,7 @@ This project uses SQLite to answer those questions from historical Olist orders.
 - **Independent Python/Decimal reconciliation** of every query's output, including customer features and RFM scores.
 - The historical run processed **99,441 orders and 112,650 order-item rows**. These are verification counts, not evidence of current marketplace performance.
 
-See [the verification record](docs/VALIDATION.md) for the environment, completed checks and published verification scope. The [first published CI run](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/runs/39019374181) passed all 36 tests, the synthetic pipeline and independent reconciliation on Python 3.12 on both Ubuntu and Windows. Historical Olist verification was performed locally on Linux.
+See [the verification record](docs/VALIDATION.md) for the environment, completed checks and published verification scope. The first published CI run (`39019374181`) passed all 36 tests, the synthetic pipeline and independent reconciliation on Python 3.12 on both Ubuntu and Windows. Historical Olist verification was performed locally on Linux.
 
 ## Quick start
 
@@ -121,7 +121,7 @@ Please cite the archived software when referring to this project:
 
 > Kaheh, Z. (2026). *Marketplace SQL Analytics: Customer and Category Intelligence* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23435889
 
-- [GitHub release v0.1.0](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/releases/tag/v0.1.0) · [Zenodo record](https://zenodo.org/records/23435889).
+- [Release notes for v0.1.0](docs/RELEASE_NOTES_v0.1.0.md) · [Zenodo record](https://zenodo.org/records/23435889).
 - Version DOI: [10.5281/zenodo.23435889](https://doi.org/10.5281/zenodo.23435889) — identifies this fixed release.
 - Concept DOI: [10.5281/zenodo.23435888](https://doi.org/10.5281/zenodo.23435888) — represents all versions and resolves to the latest one.
 - Citation files: [CITATION.cff](CITATION.cff) and [CITATION.bib](CITATION.bib). GitHub's **Cite this repository** control also provides formatted citations.

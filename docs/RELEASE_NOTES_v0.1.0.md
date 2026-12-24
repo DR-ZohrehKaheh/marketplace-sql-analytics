@@ -1,6 +1,6 @@
 # v0.1.0 — Marketplace SQL Analytics
 
-Published on 17 October 2026: [GitHub release v0.1.0](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/releases/tag/v0.1.0), [Zenodo archive](https://zenodo.org/records/23435889), version DOI [10.5281/zenodo.23435889](https://doi.org/10.5281/zenodo.23435889). This file was updated after archiving; the archived snapshot retains its original preparation notes.
+Version `v0.1.0` was published on 17 October 2026. See the [archive record](ARCHIVE.md), [Zenodo archive](https://zenodo.org/records/23435889) and version DOI [10.5281/zenodo.23435889](https://doi.org/10.5281/zenodo.23435889). This file was updated after archiving. The archived snapshot retains its original preparation notes.
 
 ## Included
 
@@ -16,7 +16,7 @@ Author and maintainer: **Dr Zohreh Kaheh**. See [AUTHORS.md](../AUTHORS.md).
 
 ## Verification
 
-[GitHub Actions run 39027040535](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/runs/39027040535), at commit `d7cafad54af52b07d158a7df330433885ae51445`, passed all 36 tests, the synthetic pipeline and independent reconciliation on Ubuntu and Windows on 17 October 2026.
+The [verification record](VALIDATION.md#ci-and-publication-status) shows that GitHub Actions run `39027040535`, at commit `d7cafad54af52b07d158a7df330433885ae51445`, passed all 36 tests, the synthetic pipeline and independent reconciliation on Ubuntu and Windows on 17 October 2026.
 
 [docs/VALIDATION.md](VALIDATION.md) separately records earlier local historical Olist verification. Historical execution was not repeated during DOI preparation. The release tag points to `d7cafad54af52b07d158a7df330433885ae51445` and has not been moved.
 
