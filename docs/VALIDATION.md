@@ -52,7 +52,7 @@ These checks validate import fidelity and transformations on the supplied snapsh
 
 ## CI and publication status
 
-The project was published on `main` in [DR-ZohrehKaheh/marketplace-sql-analytics](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics). The initial publication commit is [`f7378cdc33783734cc835d230a0294faf2f721a6`](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/commit/f7378cdc33783734cc835d230a0294faf2f721a6).
+The project was published on `main` in [DR-ZohrehKaheh/marketplace-sql-analytics](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics). The initial publication commit is `f7378cdc33783734cc835d230a0294faf2f721a6`.
 
 [GitHub Actions run 39019374181](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/actions/runs/39019374181) completed successfully on 17 October 2026. Both Ubuntu and Windows jobs passed all 36 tests, generated the synthetic reports and completed independent SQL/Python reconciliation. The uploaded 28-file tree matched the locally validated files by Git blob hash. The rendered README and GitHub's citation control were inspected.
 

@@ -126,7 +126,7 @@ Please cite the archived software when referring to this project:
 - Concept DOI: [10.5281/zenodo.23435888](https://doi.org/10.5281/zenodo.23435888) — represents all versions and resolves to the latest one.
 - Citation files: [CITATION.cff](CITATION.cff) and [CITATION.bib](CITATION.bib). GitHub's **Cite this repository** control also provides formatted citations.
 
-The archive contains the 30 files tracked at commit [`d7cafad54af52b07d158a7df330433885ae51445`](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/commit/d7cafad54af52b07d158a7df330433885ae51445). When citing later changes, include the commit identifier alongside the DOI. See the [archive record](docs/ARCHIVE.md).
+The archive contains the 30 files tracked at commit `d7cafad54af52b07d158a7df330433885ae51445`. When citing later changes, include the commit identifier alongside the DOI. See the [archive record](docs/ARCHIVE.md).
 
 **No general software reuse licence — rights reserved.** Public viewing and scholarly citation do not grant general permission to modify, redistribute or commercially use the original software. See [RIGHTS.md](RIGHTS.md); Olist data retain their separate terms.
 
