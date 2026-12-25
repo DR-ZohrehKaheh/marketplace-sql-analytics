@@ -12,6 +12,10 @@
 
 The three leading sports sellers in RJ accounted for all recorded item value in a very small group. Compare more periods and check seller availability, stock levels and substitution options before acting. A high concentration of purchases alone cannot establish supply risk.
 
+## Explore the groups
+
+[Filter the web report](https://dr-zohrehkaheh.github.io/sellers.html) or open the [Power BI project](../powerbi/). Try a minimum of ten orders in the web report. SP electronics moves to the top with 90.12%. In Power BI, select SP and electronics to check the underlying order count and item value.
+
 ## Calculation
 
 1. Restrict the input to delivered orders. Group the item value by customer state, category and seller.

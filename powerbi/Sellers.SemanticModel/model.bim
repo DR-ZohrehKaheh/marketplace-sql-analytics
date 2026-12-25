@@ -1,0 +1,121 @@
+{
+  "name": "Sellers",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Sales",
+        "columns": [
+          {
+            "name": "State",
+            "dataType": "string",
+            "sourceColumn": "State",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Market",
+            "dataType": "string",
+            "sourceColumn": "Market",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Orders",
+            "dataType": "int64",
+            "sourceColumn": "Orders",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Cents",
+            "dataType": "int64",
+            "sourceColumn": "Cents",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "BasisPoints",
+            "dataType": "int64",
+            "sourceColumn": "BasisPoints",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Delivered orders",
+            "expression": "IF(HASONEVALUE('Sales'[Market]), MAX('Sales'[Orders]))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Item value (BRL)",
+            "expression": "DIVIDE(SUM('Sales'[Cents]), 100)",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Top three share",
+            "expression": "IF(HASONEVALUE('Sales'[Market]), DIVIDE(MAX('Sales'[BasisPoints]), 10000))",
+            "formatString": "0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Groups",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Groups = #table(type table [State = text, Category = text, Market = text, Orders = Int64.Type, Cents = Int64.Type, BasisPoints = Int64.Type], {",
+                "        {\"RJ\", \"sports\", \"RJ / sports\", 6, 60126, 10000},",
+                "        {\"SP\", \"electronics\", \"SP / electronics\", 10, 81836, 9012},",
+                "        {\"RJ\", \"food\", \"RJ / food\", 11, 119303, 8070},",
+                "        {\"MG\", \"electronics\", \"MG / electronics\", 9, 100040, 7595},",
+                "        {\"RS\", \"electronics\", \"RS / electronics\", 12, 155936, 7423},",
+                "        {\"RS\", \"books\", \"RS / books\", 6, 82278, 7134},",
+                "        {\"RJ\", \"books\", \"RJ / books\", 9, 103285, 6967},",
+                "        {\"MG\", \"home\", \"MG / home\", 12, 141447, 6631},",
+                "        {\"RS\", \"food\", \"RS / food\", 10, 150153, 6325},",
+                "        {\"PR\", \"sports\", \"PR / sports\", 18, 193423, 6297},",
+                "        {\"PR\", \"food\", \"PR / food\", 9, 130176, 6116},",
+                "        {\"PR\", \"electronics\", \"PR / electronics\", 9, 136341, 6067},",
+                "        {\"RJ\", \"home\", \"RJ / home\", 13, 181008, 6067},",
+                "        {\"RS\", \"fashion\", \"RS / fashion\", 11, 126695, 6002},",
+                "        {\"RJ\", \"electronics\", \"RJ / electronics\", 13, 212236, 5902},",
+                "        {\"MG\", \"sports\", \"MG / sports\", 12, 140018, 5874},",
+                "        {\"PR\", \"books\", \"PR / books\", 12, 145321, 5726},",
+                "        {\"MG\", \"fashion\", \"MG / fashion\", 14, 159964, 5570},",
+                "        {\"SP\", \"home\", \"SP / home\", 17, 208393, 5492},",
+                "        {\"RS\", \"home\", \"RS / home\", 18, 143933, 5385},",
+                "        {\"MG\", \"books\", \"MG / books\", 9, 128062, 5366},",
+                "        {\"SP\", \"fashion\", \"SP / fashion\", 13, 132324, 5340},",
+                "        {\"PR\", \"home\", \"PR / home\", 15, 270474, 5291},",
+                "        {\"RS\", \"sports\", \"RS / sports\", 14, 132633, 5262},",
+                "        {\"SP\", \"food\", \"SP / food\", 17, 194596, 5218},",
+                "        {\"SP\", \"books\", \"SP / books\", 9, 110853, 4922},",
+                "        {\"RJ\", \"fashion\", \"RJ / fashion\", 18, 209831, 4807},",
+                "        {\"SP\", \"sports\", \"SP / sports\", 12, 185168, 4746},",
+                "        {\"PR\", \"fashion\", \"PR / fashion\", 16, 224501, 4606},",
+                "        {\"MG\", \"food\", \"MG / food\", 15, 206014, 4443}",
+                "    })",
+                "in",
+                "    Groups"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

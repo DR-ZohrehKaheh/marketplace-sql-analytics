@@ -13,7 +13,7 @@ This project uses SQLite to answer those questions from historical Olist orders.
 
 ![Top-three shares by state and category for a synthetic marketplace](docs/seller-concentration.svg)
 
-[Read the one-page seller report](docs/SELLER_REPORT.md) · [Inspect the window functions](sql/03_seller_concentration.sql)
+[Filter the 30 groups in your browser](https://dr-zohrehkaheh.github.io/sellers.html) · [Power BI project](powerbi/) · [Read the one-page seller report](docs/SELLER_REPORT.md) · [Inspect the window functions](sql/03_seller_concentration.sql)
 
 Three sellers accounted for all delivered sports item value in Rio de Janeiro in this synthetic run. Only six orders contributed to that group. Check volume and persistence before assigning a supply-risk priority.
 

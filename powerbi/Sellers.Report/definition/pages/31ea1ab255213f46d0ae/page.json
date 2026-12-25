@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
+  "name": "31ea1ab255213f46d0ae",
+  "displayName": "Seller concentration (synthetic)",
+  "displayOption": "FitToPage",
+  "height": 770,
+  "width": 1280
+}
