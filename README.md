@@ -9,6 +9,14 @@ This project uses SQLite to answer those questions from historical Olist orders.
 
 [Dr Zohreh Kaheh](https://github.com/DR-ZohrehKaheh) · [Project website](https://dr-zohrehkaheh.github.io/software.html) · [Quick start](#quick-start) · [Metric definitions](docs/METRIC_DEFINITIONS.md) · [Validation](docs/VALIDATION.md)
 
+## Seller concentration at a glance
+
+![Top-three shares by state and category for a synthetic marketplace](docs/seller-concentration.svg)
+
+[Read the one-page seller report](docs/SELLER_REPORT.md) · [Inspect the window functions](sql/03_seller_concentration.sql)
+
+Three sellers accounted for all delivered sports item value in Rio de Janeiro in this synthetic run. Only six orders contributed to that group. Check volume and persistence before assigning a supply-risk priority.
+
 ## Verified scope
 
 - **Nine SQL analyses**, exercised on deterministic synthetic data and a separately downloaded historical Olist dataset.
